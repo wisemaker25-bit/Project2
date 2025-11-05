@@ -1,6 +1,6 @@
-p{
+h1{
     color: blue;
 }
-a:hover{
+h1:hover{
     color: red;
 }
